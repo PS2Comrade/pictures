@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" style="background:#0a0a0a;font-family:ui-monospace,Menlo,monospace">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ef4444"/>
+    </marker>
+  </defs>
+  <text x="20" y="28" fill="#ef4444" font-size="12" font-weight="bold">CityStage.onUpdate()V</text>
+  <rect x="20" y="42" width="130" height="44" fill="#111111" stroke="#262626"/>
+  <text x="85" y="68" fill="#e5e5e5" font-size="11" text-anchor="middle">asyncRunnables</text>
+  <line x1="150" y1="64" x2="170" y2="64" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="170" y="42" width="135" height="44" fill="#111111" stroke="#262626"/>
+  <text x="237" y="68" fill="#e5e5e5" font-size="11" text-anchor="middle">TimedEffectMgr</text>
+  <line x1="305" y1="64" x2="325" y2="64" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="325" y="42" width="125" height="44" fill="#111111" stroke="#262626"/>
+  <text x="387" y="68" fill="#e5e5e5" font-size="11" text-anchor="middle">MusicBox State</text>
+  <line x1="450" y1="64" x2="470" y2="64" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="470" y="42" width="120" height="44" fill="#111111" stroke="#262626"/>
+  <text x="530" y="68" fill="#e5e5e5" font-size="11" text-anchor="middle">Touch / Key</text>
+  <line x1="590" y1="64" x2="610" y2="64" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="610" y="42" width="130" height="44" fill="#111111" stroke="#262626"/>
+  <text x="675" y="68" fill="#e5e5e5" font-size="11" text-anchor="middle">Lua updateMethods</text>
+
+  <text x="20" y="128" fill="#ef4444" font-size="12" font-weight="bold">CityStage.drawCity()V</text>
+  <rect x="20" y="142" width="130" height="44" fill="#111111" stroke="#262626"/>
+  <text x="85" y="168" fill="#e5e5e5" font-size="11" text-anchor="middle">setColor(WHITE)</text>
+  <line x1="150" y1="164" x2="170" y2="164" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="170" y="142" width="135" height="44" fill="#111111" stroke="#262626"/>
+  <text x="237" y="168" fill="#e5e5e5" font-size="11" text-anchor="middle">World Render</text>
+  <line x1="305" y1="164" x2="325" y2="164" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="325" y="142" width="125" height="44" fill="#111111" stroke="#262626"/>
+  <text x="387" y="168" fill="#e5e5e5" font-size="11" text-anchor="middle">city.update()</text>
+  <line x1="450" y1="164" x2="470" y2="164" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="470" y="142" width="120" height="44" fill="#111111" stroke="#dc2626"/>
+  <text x="530" y="168" fill="#e5e5e5" font-size="11" text-anchor="middle">postProcessors</text>
+  <line x1="590" y1="164" x2="610" y2="164" stroke="#ef4444" marker-end="url(#b)"/>
+  <rect x="610" y="142" width="130" height="44" fill="#111111" stroke="#262626"/>
+  <text x="675" y="168" fill="#e5e5e5" font-size="11" text-anchor="middle">Active Tool Draw</text>
+</svg>
